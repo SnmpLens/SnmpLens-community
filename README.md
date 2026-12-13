@@ -7,7 +7,7 @@
 <p align="center">
   Simulator models and dashboard presets, contributed by whoever has the equipment.
   <br />
-  For <a href="https://github.com/Wasabules/SnmpLens">SnmpLens</a>, the SNMP MIB browser and monitoring desktop application.
+  For <a href="https://github.com/SnmpLens/SnmpLens">SnmpLens</a>, the SNMP MIB browser and monitoring desktop application.
 </p>
 
 ---
@@ -44,4 +44,4 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). The short version:
 
 Everything in `models/` and `presets/` is released under [CC0 1.0](LICENSE): no rights reserved, no attribution required. Contributing means agreeing to that — it is what lets anyone ship, edit and redistribute these files, including inside SnmpLens itself.
 
-The SnmpLens application is MIT-licensed and lives [in its own repository](https://github.com/Wasabules/SnmpLens).
+The SnmpLens application is MIT-licensed and lives [in its own repository](https://github.com/SnmpLens/SnmpLens).
